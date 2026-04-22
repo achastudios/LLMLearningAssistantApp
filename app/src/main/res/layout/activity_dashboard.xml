@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- This is the upgraded dashboard screen layout -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_screen_gradient">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <!-- This is the welcome heading -->
+        <TextView
+            android:id="@+id/tvHelloName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hello,\nYour Name"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"
+            android:layout_marginTop="10dp" />
+
+        <!-- This is the task due indicator -->
+        <TextView
+            android:id="@+id/tvTaskDue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="You have 1 task due"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"
+            android:background="#79FF90"
+            android:paddingLeft="10dp"
+            android:paddingTop="6dp"
+            android:paddingRight="10dp"
+            android:paddingBottom="6dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="20dp" />
+
+        <!-- This is the generated task card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:padding="18dp"
+            android:layout_marginBottom="16dp">
+
+            <!-- This is the small AI label -->
+            <TextView
+                android:id="@+id/tvAiTaskLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Generated Task 1"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:layout_marginBottom="10dp" />
+
+            <!-- This shows the generated task title/description -->
+            <TextView
+                android:id="@+id/tvGeneratedTask"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Generated Task 1\nSmall Description for the generated Task"
+                android:textSize="18sp"
+                android:textColor="@android:color/white"
+                android:lineSpacingExtra="2dp" />
+
+            <!-- This opens the generated task -->
+            <Button
+                android:id="@+id/btnOpenTask"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Open Task"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"
+                android:backgroundTint="#42F55A"
+                android:layout_marginTop="14dp" />
+        </LinearLayout>
+
+        <!-- This lesson summary utility button -->
+        <Button
+            android:id="@+id/btnGenerateSummary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Produce a Short Summary of a Lesson"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"
+            android:backgroundTint="#42F55A"
+            android:padding="12dp" />
+
+    </LinearLayout>
+</ScrollView>

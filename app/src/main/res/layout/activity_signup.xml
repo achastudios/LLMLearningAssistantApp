@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- This is the polished sign up screen layout -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_screen_gradient">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- This is the sign up heading -->
+        <TextView
+            android:id="@+id/tvSignupTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Lets get you\nSetup!"
+            android:textSize="34sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="20dp" />
+
+        <!-- This is the profile image area -->
+        <FrameLayout
+            android:layout_width="140dp"
+            android:layout_height="140dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="24dp">
+
+            <!-- Main profile circle -->
+            <ImageView
+                android:id="@+id/ivProfilePlaceholder"
+                android:layout_width="140dp"
+                android:layout_height="140dp"
+                android:background="@drawable/bg_profile_circle"
+                android:padding="24dp"
+                android:src="@android:drawable/ic_menu_myplaces"
+                android:scaleType="centerInside"
+                android:tint="@android:color/black" />
+
+            <!-- Small plus badge -->
+            <TextView
+                android:id="@+id/tvPlusBadge"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:layout_gravity="bottom|end"
+                android:background="@drawable/bg_plus_badge"
+                android:gravity="center"
+                android:text="+"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"
+                android:textSize="18sp" />
+        </FrameLayout>
+
+        <!-- This is the username input -->
+        <EditText
+            android:id="@+id/etUsername"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Username"
+            android:textSize="16sp"
+            android:background="@android:color/white"
+            android:padding="14dp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- This is the email input -->
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Email"
+            android:inputType="textEmailAddress"
+            android:textSize="16sp"
+            android:background="@android:color/white"
+            android:padding="14dp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- This is the confirm email input -->
+        <EditText
+            android:id="@+id/etConfirmEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Confirm Email"
+            android:inputType="textEmailAddress"
+            android:textSize="16sp"
+            android:background="@android:color/white"
+            android:padding="14dp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- This is the password input -->
+        <EditText
+            android:id="@+id/etPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Password"
+            android:inputType="textPassword"
+            android:textSize="16sp"
+            android:background="@android:color/white"
+            android:padding="14dp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- This is the confirm password input -->
+        <EditText
+            android:id="@+id/etConfirmPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Confirm Password"
+            android:inputType="textPassword"
+            android:textSize="16sp"
+            android:background="@android:color/white"
+            android:padding="14dp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- This is the phone number input -->
+        <EditText
+            android:id="@+id/etPhone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Phone Number"
+            android:inputType="phone"
+            android:textSize="16sp"
+            android:background="@android:color/white"
+            android:padding="14dp"
+            android:layout_marginBottom="20dp" />
+
+        <!-- This button creates the account -->
+        <Button
+            android:id="@+id/btnCreateAccount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Create New Account"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"
+            android:backgroundTint="#42F55A"
+            android:padding="12dp" />
+
+    </LinearLayout>
+</ScrollView>
